@@ -3,7 +3,7 @@
     <AmbientGlow />
     <div class="relative mx-auto max-w-page">
       <SectionKicker class="animate-rise">
-        Website Developer · Roodepoort, Gauteng
+        Website Developer · Florida, Roodepoort, Gauteng
       </SectionKicker>
 
       <h1

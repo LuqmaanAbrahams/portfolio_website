@@ -2,7 +2,7 @@
 usePageSeo({
   title: "About — Luqmaan Abrahams",
   description:
-    "Website developer in Roodepoort, Gauteng. BSc in computer and information sciences from Monash South Africa, freelancing since December 2024.",
+    "Website developer in Florida, Roodepoort, Gauteng. Bachelor of Computer and Information Sciences from IIEMSA, freelancing since December 2024.",
 });
 </script>
 

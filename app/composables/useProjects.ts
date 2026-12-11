@@ -56,7 +56,7 @@ export const useProjects = (): Project[] => [
     kicker: "Ecommerce · CMS",
     summary:
       "A photography ecommerce site with a CMS behind it, so the shop's imagery and listings stay in the owner's hands.",
-    tags: ["Nuxt.js", "Vue.js", "TypeScript", "Firebase"],
+    tags: ["Nuxt.js", "Vue.js", "TypeScript", "Firebase", "PayFast"],
     image: "/zafariScreenShot.png",
     imageAlt:
       "The Zafari Africa storefront: a \"Premium African Wildlife Prints\" hero over a photo of a rolled print, with a Browse Collection button and cards for sizing, print quality and shipping.",
@@ -64,7 +64,7 @@ export const useProjects = (): Project[] => [
     link: { href: "https://zafariafrica.co.za/", label: "Visit site" },
     year: "2025",
     description:
-      "A photography ecommerce website with a CMS. The frontend is Vue with Nuxt modules; the backend is TypeScript on Nuxt, with Firebase for database storage and backend hosting.",
+      "A photography ecommerce website with a CMS. The frontend is Vue with Nuxt modules; the backend is TypeScript on Nuxt, with Firebase for database storage and backend hosting. Built as part of a 3-person team. I owned the PayFast payment integration and worked on the CMS's discount codes and product/tag tools.",
     specs: [
       { label: "Frontend", value: "HTML / CSS, Vue.js, Nuxt.js modules" },
       { label: "Backend", value: "TypeScript, Nuxt.js" },
@@ -86,7 +86,7 @@ export const useProjects = (): Project[] => [
     link: { href: "https://ventrox.co.za/", label: "Visit site" },
     year: "2025",
     description:
-      "A business marketing website for a deep cleaning company specialising in surface disinfection and odour removal and control. Vue and Nuxt on the frontend, TypeScript and Nuxt on the backend, hosted on Firebase.",
+      "A business marketing website for a deep cleaning company specialising in surface disinfection and odour removal and control. Vue and Nuxt on the frontend, TypeScript and Nuxt on the backend, hosted on Firebase. Built as part of a 3-person team. I designed and built several of the pages and worked with the team on on-page SEO.",
     specs: [
       { label: "Frontend", value: "HTML / CSS, Vue.js, Nuxt.js modules" },
       { label: "Backend", value: "TypeScript, Nuxt.js" },

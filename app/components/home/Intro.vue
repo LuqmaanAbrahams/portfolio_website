@@ -6,8 +6,12 @@ const skills = [
   { label: "Vue.js", variant: "accent" },
   { label: "Nuxt.js", variant: "accent" },
   { label: "Node.js", variant: "accent" },
+  { label: "JavaScript", variant: "accent" },
   { label: "TypeScript", variant: "neutral" },
   { label: "Firebase", variant: "neutral" },
+  { label: "Express", variant: "neutral" },
+  { label: "PayFast", variant: "neutral" },
+  { label: "SQL", variant: "outline" },
   { label: "C#", variant: "outline" },
   { label: "Java", variant: "outline" },
 ] as const;
@@ -23,9 +27,9 @@ const skills = [
           Hello — I'm Luqmaan
         </h2>
         <p class="mt-4 text-body leading-body text-neutral-400 text-pretty">
-          I studied for three years at Monash University South Africa and
-          graduated with distinction, a bachelor's in computer and information
-          sciences specialising in application development. I've been
+          I studied at IIEMSA from 2020 to 2022 and graduated with
+          distinction, with a Bachelor of Computer and Information Sciences
+          focusing on application development. I've been
           freelancing since December 2024, and what I enjoy most is getting a
           client to the website they pictured — built, working, and easy for
           them to run.

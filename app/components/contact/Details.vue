@@ -12,7 +12,7 @@ const details = [
     value: "github.com/LuqmaanAbrahams",
     href: "https://github.com/LuqmaanAbrahams",
   },
-  { label: "Based in", value: "Roodepoort, Gauteng, South Africa" },
+  { label: "Based in", value: "Florida, Roodepoort, Gauteng, South Africa" },
 ];
 </script>
 

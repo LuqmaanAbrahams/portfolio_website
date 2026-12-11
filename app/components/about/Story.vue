@@ -8,12 +8,12 @@ const learning = ["Nuxt server routes", "TypeScript", "Firebase"];
   >
     <div class="flex flex-col gap-5">
       <p class="text-body leading-body text-neutral-300 text-pretty">
-        I studied three years at Monash University South Africa and graduated
-        with distinction — a bachelor's in computer and information sciences,
-        specialising in application development, from 2020 to 2022.
+        Studied at IIEMSA (2020–2022) and graduated with distinction, with a
+        Bachelor of Computer and Information Sciences, focusing on application
+        development.
       </p>
       <p class="text-body leading-body text-neutral-400 text-pretty">
-        I'm based in Roodepoort, Gauteng, South Africa, and I've been
+        I'm based in Florida, Roodepoort, Gauteng, South Africa, and I've been
         freelancing since December 2024. My work so far has been front to back
         on small business sites: an ecommerce store with a CMS for a
         photographer, and a marketing site for a deep cleaning company. I'm
@@ -34,12 +34,12 @@ const learning = ["Nuxt server routes", "TypeScript", "Firebase"];
     <aside class="flex flex-col gap-3.5">
       <AboutFactCard
         kicker="Education"
-        title="BSc Computer & Information Sciences"
-        meta="Monash University South Africa · 2020–2022 · Graduated with distinction · Application development"
+        title="Bachelor of Computer & Information Sciences"
+        meta="IIEMSA · 2020–2022 · Graduated with distinction · Application development"
       />
       <AboutFactCard
         kicker="Based in"
-        title="Roodepoort, Gauteng"
+        title="Florida, Roodepoort, Gauteng"
         meta="South Africa · Working with clients remotely"
       />
       <AboutFactCard kicker="Currently learning" title="Deepening the Nuxt stack">
