@@ -2,7 +2,7 @@
 usePageSeo({
   title: "Contact — Luqmaan Abrahams",
   description:
-    "Get in touch about a freelance project or a full-time role. Website developer based in Roodepoort, Gauteng, South Africa.",
+    "Get in touch about a freelance project or a full-time role. Website developer based in Florida, Roodepoort, Gauteng, South Africa.",
 });
 </script>
 
